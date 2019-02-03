@@ -10,9 +10,6 @@ Data Structures Using Python Language
 * Insertion Sort
 * Linear Search
 
-
-***
-
 Jasti Satyakrishna
 M.Tech(CS&E)
 https://www.linkedin.com/in/jasti-satyakrishna-10266b174/
